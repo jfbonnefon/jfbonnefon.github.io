@@ -5,7 +5,7 @@
     <link>/publication/</link>
       <atom:link href="/publication/index.xml" rel="self" type="application/rss+xml" />
     <description>Publications</description>
-    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Fri, 16 Oct 2026 00:00:00 +0000</lastBuildDate>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Sat, 02 Jan 2027 00:00:00 +0000</lastBuildDate>
     <image>
       <url>/images/icon_hu0b7a4cb9992c9ac0e91bd28ffd38dd00_9727_512x512_fill_lanczos_center_2.png</url>
       <title>Publications</title>
@@ -13,10 +13,18 @@
     </image>
     
     <item>
+      <title>People believe they personally understand opaque AI decisions even though they judge them as less understandable</title>
+      <link>/publication/chb27/</link>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <guid>/publication/chb27/</guid>
+      <description></description>
+    </item>
+    
+    <item>
       <title>A modular review of the evidence for harmful manipulation by large language models</title>
-      <link>/publication/cop26/</link>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-      <guid>/publication/cop26/</guid>
+      <link>/publication/cop27/</link>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <guid>/publication/cop27/</guid>
       <description></description>
     </item>
     

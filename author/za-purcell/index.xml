@@ -5,12 +5,20 @@
     <link>/author/za-purcell/</link>
       <atom:link href="/author/za-purcell/index.xml" rel="self" type="application/rss+xml" />
     <description>ZA Purcell</description>
-    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Wed, 17 Jun 2026 00:00:00 +0000</lastBuildDate>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Sat, 02 Jan 2027 00:00:00 +0000</lastBuildDate>
     <image>
       <url>/images/icon_hu0b7a4cb9992c9ac0e91bd28ffd38dd00_9727_512x512_fill_lanczos_center_2.png</url>
       <title>ZA Purcell</title>
       <link>/author/za-purcell/</link>
     </image>
+    
+    <item>
+      <title>People believe they personally understand opaque AI decisions even though they judge them as less understandable</title>
+      <link>/publication/chb27/</link>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <guid>/publication/chb27/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>Whistleblowers can contain the unethical externalities of human-AI delegation</title>
